@@ -1,7 +1,7 @@
 set -euo pipefail          # ← 关键：任何一步失败立刻停止
 
 # 1. 拉代码
-git pull origin master
+git pull origin main
 
 # 2. 先构建（构建失败会直接退出，不碰线上）
 TAG=$(git rev-parse --short HEAD)
