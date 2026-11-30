@@ -12,7 +12,7 @@ docker rm -f resume 2>/dev/null || true
 docker run -d \
   --name resume \
   --restart unless-stopped \
-  --network web_net \
+  --network pw_network \
   resume:latest
 
 echo "部署完成：resume:${TAG}"
