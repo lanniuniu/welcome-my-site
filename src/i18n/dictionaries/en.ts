@@ -91,7 +91,7 @@ export const dictionary = {
         description:
           "A personal blog built early in my career to understand the full web application development workflow, and to keep recording and summarizing along the way. The frontend uses Vue 2 as the base framework, mostly with native JS and CSS. The backend uses Egg.js and MongoDB for CRUD operations, deployed on a cloud server with Docker.",
         tech: ["vue2", "js", "css", "eggjs", "mongoDB"],
-        link: "http://139.186.159.237/",
+        link: "http://139.186.159.237/blog",
       },
       {
         title: "welcome to web3",
