@@ -91,7 +91,7 @@ export const dictionary = {
         description:
           "大学毕业刚进入工作的那段时间，为了了解整个web应用的开发流程，而建立的个人博客网站。更是为了在学习工作中，不断记录总结。前端使用vue2作为基础框架，大都采用原生的js和css。后端使用eggjs、mongodb，实现对博客的增删改查，使用云服务器、docker部署。",
         tech: ["vue2", "js", "css", "eggjs", "mongoDB"],
-        link: "http://139.186.159.237/",
+        link: "http://139.186.159.237/blog",
       },
       {
         title: "welcome to web3",
