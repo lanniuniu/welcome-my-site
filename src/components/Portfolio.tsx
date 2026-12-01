@@ -2,6 +2,7 @@
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { Locale } from "@/i18n/config";
 import { Sidebar } from "@/components/Sidebar";
+import CopyrightYear from "./CopyrightYear";
 
 type Props = {
   dict: Dictionary;
@@ -113,7 +114,7 @@ export async function Portfolio({ dict, locale }: Props) {
             ))}
           </ul>
           <p className="footer-copy">
-            © {new Date().getFullYear()} {name}. {dict.footer.copy}
+            © <CopyrightYear /> {name}. {dict.footer.copy}
           </p>
         </footer>
       </main>
