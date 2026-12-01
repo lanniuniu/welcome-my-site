@@ -15,4 +15,8 @@ docker run -d \
   --network pw_network \
   resume:latest
 
+docker container prune -f
+docker image prune -f
+docker builder prune -a
+
 echo "部署完成：resume:${TAG}"

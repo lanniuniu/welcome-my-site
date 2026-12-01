@@ -1,20 +1,17 @@
 # ---------- 构建阶段 ----------
-FROM node:26-alpine AS build 
+FROM node:26-alpine AS build
 WORKDIR /app
+
 COPY package*.json ./
-RUN npm install --registry=https://registry.npm.taobao.org
+RUN npm install --registry=https://registry.npmmirror.com
 COPY . .
 RUN npm run build
+# 产物在 /app/out
 
-# ---------- 运行阶段 ----------
+# ---------- 运行阶段：nginx 托管静态文件 ----------
 FROM node:26-alpine
-WORKDIR /app
-ENV NODE_ENV=production
-ENV HOSTNAME=0.0.0.0
-ENV PORT=3000
-COPY --from=build /app/.next/standalone ./
-COPY --from=build /app/.next/static ./.next/static
-COPY --from=build /app/public ./public
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /app/out /usr/share/nginx/html
 
 EXPOSE 3000
-CMD ["node", "server.js"]
+CMD ["nginx", "-g", "daemon off;"]
