@@ -9,9 +9,9 @@ RUN npm run build
 # 产物在 /app/out
 
 # ---------- 运行阶段：nginx 托管静态文件 ----------
-FROM node:26-alpine
+FROM nginx:1.14.0
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/out /usr/share/nginx/html
 
-EXPOSE 3000
+EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
