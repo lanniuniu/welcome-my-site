@@ -17,6 +17,6 @@ docker run -d \
 
 docker container prune -f
 docker image prune -f
-docker builder prune -af
+docker builder prune -a -f
 
 echo "部署完成：resume:${TAG}"
