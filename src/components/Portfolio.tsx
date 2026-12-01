@@ -1,4 +1,4 @@
-import { connection } from "next/server";
+// import { connection } from "next/server";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { Locale } from "@/i18n/config";
 import { Sidebar } from "@/components/Sidebar";
@@ -10,7 +10,7 @@ type Props = {
 
 export async function Portfolio({ dict, locale }: Props) {
   // 开启 SSR：等待真实请求后再渲染页面主体
-  await connection();
+  // await connection();
 
   const name = dict.identity.name;
 
