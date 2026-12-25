@@ -14,7 +14,7 @@ export const dictionary = {
     ],
   },
   brand: {
-    role: "前端工程师 / AI全栈工程师",
+    role: "前端 / AI全栈 / AI Agent",
     location: "中国",
     loading: "加载中",
     loadingSub: "SSR 渲染",
@@ -22,7 +22,7 @@ export const dictionary = {
   },
   hero: {
     greeting: "你好，我是",
-    subtitle: "前端工程师 / AI全栈工程师",
+    subtitle: "前端开发 / AI全栈开发 / AI Agent开发",
     kicker: "01 / About",
   },
   about: {

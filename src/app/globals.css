@@ -200,7 +200,8 @@ a {
 }
 
 .content {
-  width: min(920px, 100%);
+  width: 100%;
+  max-width: 1200px;
   padding: 3.5rem clamp(1.25rem, 4vw, 3rem) 4rem;
 }
 

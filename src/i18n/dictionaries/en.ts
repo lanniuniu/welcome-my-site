@@ -14,7 +14,7 @@ export const dictionary = {
     ],
   },
   brand: {
-    role: "Frontend Engineer / AI Full-Stack Engineer",
+    role: "Frontend / AI Full-Stack / AI Agent",
     location: "China",
     loading: "Loading",
     loadingSub: "SSR rendering",
@@ -22,7 +22,7 @@ export const dictionary = {
   },
   hero: {
     greeting: "Hi, I'm",
-    subtitle: "Frontend Engineer / AI Full-Stack Engineer",
+    subtitle: "Frontend Engineer / AI Full-Stack Engineer / AI Agent Engineer",
     kicker: "01 / About",
   },
   about: {
