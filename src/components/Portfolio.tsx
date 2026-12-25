@@ -60,7 +60,11 @@ export async function Portfolio({ dict, locale }: Props) {
             <h2 className="section-title">{dict.resume.title}</h2>
           </header>
 
-          <a className="work-link" href={dict.resume.url} download={dict.resume.name}>
+          <a
+            className="work-link"
+            href={dict.resume.url}
+            download={dict.resume.name}
+          >
             {dict.resume.tips}
           </a>
         </section>
@@ -84,15 +88,29 @@ export async function Portfolio({ dict, locale }: Props) {
                     </li>
                   ))}
                 </ul>
-                <a
-                  className="work-link"
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {dict.works.viewProject}
-                  <span aria-hidden="true"> →</span>
-                </a>
+                <div className="flex justify-between">
+                  {project.github && (
+                    <a
+                      className="work-link"
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github
+                      <span aria-hidden="true"> →</span>
+                    </a>
+                  )}
+
+                  <a
+                    className="work-link"
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {dict.works.viewProject}
+                    <span aria-hidden="true"> →</span>
+                  </a>
+                </div>
               </article>
             ))}
           </div>
